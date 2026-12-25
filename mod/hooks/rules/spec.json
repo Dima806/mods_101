@@ -1,0 +1,35 @@
+[
+  {
+    "example_clean": "uv add requests",
+    "example_violation": "pip install requests",
+    "id": "uv_not_pip",
+    "message": "Use uv, not pip. For a dependency run `uv add <pkg>`; for a one-off install into the environment run `uv pip install <pkg>`.",
+    "path_filter": null,
+    "pattern": "(?<!uv )(?<![\\w.])pip[\\d]*\\s+install\\b",
+    "scope": "command",
+    "severity": "block",
+    "title": "Use uv, not pip"
+  },
+  {
+    "example_clean": "The pane updates live, always visible.",
+    "example_violation": "The pane updates live \u2014 always visible.",
+    "id": "no_em_dash",
+    "message": "No em dashes. Replace the em dash with a comma, parentheses, a colon, or a hyphen.",
+    "path_filter": null,
+    "pattern": "[\\u2014]",
+    "scope": "edit",
+    "severity": "block",
+    "title": "No em dashes"
+  },
+  {
+    "example_clean": "assert score == planted.expected_score",
+    "example_violation": "assert score == 0.91",
+    "id": "arena_assert",
+    "message": "Arena rule: a test should measure against planted truth, not assert a hardcoded literal. Compare to the planted value, not the constant.",
+    "path_filter": "(^|/)(tests?/|test_|.*_test\\.py)",
+    "pattern": "assert\\s+[\\w.\\[\\]()]+\\s*==\\s*-?\\d+(?:\\.\\d+)?",
+    "scope": "edit",
+    "severity": "warn",
+    "title": "Arenas measure, they do not assert a constant"
+  }
+]

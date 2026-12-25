@@ -1,0 +1,6 @@
+{
+  "name": "mods-101-guardrails",
+  "version": "0.1.0",
+  "description": "Enforce the house workflow (uv-not-pip, no em dashes, arena-assert) at the moment of action, with a repo-health pane, a status line, toasts, and slash commands.",
+  "types": "./types/index.d.ts"
+}

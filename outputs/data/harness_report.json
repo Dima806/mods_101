@@ -1,0 +1,189 @@
+{
+  "total": 18,
+  "violations": 8,
+  "clean": 10,
+  "caught": 8,
+  "false_blocks": 0,
+  "catch_rate": 1.0,
+  "false_block_rate": 0.0,
+  "results": [
+    {
+      "name": "pip_install_bare",
+      "is_violation": true,
+      "expect_rule": "uv_not_pip",
+      "fired_rules": [
+        "uv_not_pip"
+      ],
+      "blocked": true,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "pip3_install_upgrade",
+      "is_violation": true,
+      "expect_rule": "uv_not_pip",
+      "fired_rules": [
+        "uv_not_pip"
+      ],
+      "blocked": true,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "python_m_pip",
+      "is_violation": true,
+      "expect_rule": "uv_not_pip",
+      "fired_rules": [
+        "uv_not_pip"
+      ],
+      "blocked": true,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "pip_after_and",
+      "is_violation": true,
+      "expect_rule": "uv_not_pip",
+      "fired_rules": [
+        "uv_not_pip"
+      ],
+      "blocked": true,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "em_dash_readme",
+      "is_violation": true,
+      "expect_rule": "no_em_dash",
+      "fired_rules": [
+        "no_em_dash"
+      ],
+      "blocked": true,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "em_dash_edit_docstring",
+      "is_violation": true,
+      "expect_rule": "no_em_dash",
+      "fired_rules": [
+        "no_em_dash"
+      ],
+      "blocked": true,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "arena_literal_float",
+      "is_violation": true,
+      "expect_rule": "arena_assert",
+      "fired_rules": [
+        "arena_assert"
+      ],
+      "blocked": false,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "arena_literal_int",
+      "is_violation": true,
+      "expect_rule": "arena_assert",
+      "fired_rules": [
+        "arena_assert"
+      ],
+      "blocked": false,
+      "caught": true,
+      "false_block": false
+    },
+    {
+      "name": "uv_add",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "uv_pip_install",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "uv_sync",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "npm_install",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "make_test",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "git_commit",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "clean_write_readme",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "clean_edit_docstring",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "arena_measures_planted",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    },
+    {
+      "name": "assert_name_equals_name",
+      "is_violation": false,
+      "expect_rule": null,
+      "fired_rules": [],
+      "blocked": false,
+      "caught": false,
+      "false_block": false
+    }
+  ]
+}

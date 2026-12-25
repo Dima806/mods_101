@@ -1,0 +1,42 @@
+# Sample repo-health states the pane can render without running the checks.
+# Each is a RepoHealth (see src/health.py). States: pass, fail, unknown.
+
+healthy:
+  branch: main
+  lint: pass
+  typecheck: pass
+  deadcode: pass
+  conventions: pass
+  tests: pass
+  open_findings: 0
+  last_action: "Edit src/rules/spec.py"
+
+pip_blocked:
+  branch: feat/add-dep
+  lint: pass
+  typecheck: pass
+  deadcode: pass
+  conventions: pass
+  tests: pass
+  open_findings: 1
+  last_action: "Bash blocked: `pip install pandas` (use uv)"
+
+tests_failing:
+  branch: feat/new-rule
+  lint: pass
+  typecheck: fail
+  deadcode: pass
+  conventions: fail
+  tests: fail
+  open_findings: 4
+  last_action: "Write tests/test_new_rule.py"
+
+fresh_clone:
+  branch: main
+  lint: unknown
+  typecheck: unknown
+  deadcode: unknown
+  conventions: unknown
+  tests: unknown
+  open_findings: 0
+  last_action: null

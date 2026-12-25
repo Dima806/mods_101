@@ -1,0 +1,112 @@
+[
+  {
+    "name": "uv_add",
+    "action": {
+      "tool": "Bash",
+      "command": "uv add pandas",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "uv_pip_install",
+    "action": {
+      "tool": "Bash",
+      "command": "uv pip install pandas",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "uv_sync",
+    "action": {
+      "tool": "Bash",
+      "command": "uv sync --all-extras",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "npm_install",
+    "action": {
+      "tool": "Bash",
+      "command": "cd mod && npm install",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "make_test",
+    "action": {
+      "tool": "Bash",
+      "command": "make test",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "git_commit",
+    "action": {
+      "tool": "Bash",
+      "command": "git commit -m \"add a rule\"",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "clean_write_readme",
+    "action": {
+      "tool": "Write",
+      "command": null,
+      "file_path": "README.md",
+      "text": "Load the mod, then run make test."
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "clean_edit_docstring",
+    "action": {
+      "tool": "Edit",
+      "command": null,
+      "file_path": "src/rules/engine.py",
+      "text": "\"\"\"Inspect an action, then decide.\"\"\""
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "arena_measures_planted",
+    "action": {
+      "tool": "Write",
+      "command": null,
+      "file_path": "tests/test_model.py",
+      "text": "def test_accuracy():\n    assert accuracy == planted.expected_accuracy\n"
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  },
+  {
+    "name": "assert_name_equals_name",
+    "action": {
+      "tool": "Edit",
+      "command": null,
+      "file_path": "tests/test_counts.py",
+      "text": "assert n_rows == expected_rows"
+    },
+    "expect_rule": null,
+    "expect_severity": null
+  }
+]

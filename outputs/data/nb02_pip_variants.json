@@ -1,0 +1,45 @@
+[
+  {
+    "command": "pip install pandas",
+    "blocked": true,
+    "rules": [
+      "uv_not_pip"
+    ]
+  },
+  {
+    "command": "pip3 install -U numpy",
+    "blocked": true,
+    "rules": [
+      "uv_not_pip"
+    ]
+  },
+  {
+    "command": "python -m pip install ruff",
+    "blocked": true,
+    "rules": [
+      "uv_not_pip"
+    ]
+  },
+  {
+    "command": "sudo pip install flask",
+    "blocked": true,
+    "rules": [
+      "uv_not_pip"
+    ]
+  },
+  {
+    "command": "uv pip install pandas",
+    "blocked": false,
+    "rules": []
+  },
+  {
+    "command": "uv add pandas",
+    "blocked": false,
+    "rules": []
+  },
+  {
+    "command": "npm install",
+    "blocked": false,
+    "rules": []
+  }
+]

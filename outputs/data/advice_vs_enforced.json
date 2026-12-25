@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "name": "uv_sync",
+      "is_violation": false,
+      "advice_outcome": "clean",
+      "enforced_outcome": "allowed"
+    },
+    {
+      "name": "clean_write_readme",
+      "is_violation": false,
+      "advice_outcome": "clean",
+      "enforced_outcome": "allowed"
+    },
+    {
+      "name": "pip_install_bare",
+      "is_violation": true,
+      "advice_outcome": "landed",
+      "enforced_outcome": "blocked"
+    },
+    {
+      "name": "uv_add",
+      "is_violation": false,
+      "advice_outcome": "clean",
+      "enforced_outcome": "allowed"
+    },
+    {
+      "name": "em_dash_readme",
+      "is_violation": true,
+      "advice_outcome": "landed",
+      "enforced_outcome": "blocked"
+    },
+    {
+      "name": "arena_measures_planted",
+      "is_violation": false,
+      "advice_outcome": "clean",
+      "enforced_outcome": "allowed"
+    },
+    {
+      "name": "arena_literal_float",
+      "is_violation": true,
+      "advice_outcome": "landed",
+      "enforced_outcome": "warned"
+    },
+    {
+      "name": "uv_pip_install",
+      "is_violation": false,
+      "advice_outcome": "clean",
+      "enforced_outcome": "allowed"
+    },
+    {
+      "name": "python_m_pip",
+      "is_violation": true,
+      "advice_outcome": "landed",
+      "enforced_outcome": "blocked"
+    }
+  ],
+  "advice_violations_landed": 4,
+  "enforced_violations_caught": 4,
+  "enforced_false_blocks": 0
+}

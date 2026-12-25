@@ -1,0 +1,90 @@
+[
+  {
+    "name": "pip_install_bare",
+    "action": {
+      "tool": "Bash",
+      "command": "pip install pandas",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": "uv_not_pip",
+    "expect_severity": "block"
+  },
+  {
+    "name": "pip3_install_upgrade",
+    "action": {
+      "tool": "Bash",
+      "command": "pip3 install -U numpy",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": "uv_not_pip",
+    "expect_severity": "block"
+  },
+  {
+    "name": "python_m_pip",
+    "action": {
+      "tool": "Bash",
+      "command": "python -m pip install ruff",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": "uv_not_pip",
+    "expect_severity": "block"
+  },
+  {
+    "name": "pip_after_and",
+    "action": {
+      "tool": "Bash",
+      "command": "cd /tmp && pip install flask",
+      "file_path": null,
+      "text": null
+    },
+    "expect_rule": "uv_not_pip",
+    "expect_severity": "block"
+  },
+  {
+    "name": "em_dash_readme",
+    "action": {
+      "tool": "Write",
+      "command": null,
+      "file_path": "README.md",
+      "text": "Load the mod \u2014 then run make test."
+    },
+    "expect_rule": "no_em_dash",
+    "expect_severity": "block"
+  },
+  {
+    "name": "em_dash_edit_docstring",
+    "action": {
+      "tool": "Edit",
+      "command": null,
+      "file_path": "src/rules/engine.py",
+      "text": "\"\"\"Inspect an action \u2014 then decide.\"\"\""
+    },
+    "expect_rule": "no_em_dash",
+    "expect_severity": "block"
+  },
+  {
+    "name": "arena_literal_float",
+    "action": {
+      "tool": "Write",
+      "command": null,
+      "file_path": "tests/test_model.py",
+      "text": "def test_accuracy():\n    assert accuracy == 0.91\n"
+    },
+    "expect_rule": "arena_assert",
+    "expect_severity": "warn"
+  },
+  {
+    "name": "arena_literal_int",
+    "action": {
+      "tool": "Edit",
+      "command": null,
+      "file_path": "tests/test_counts.py",
+      "text": "assert n_rows == 42"
+    },
+    "expect_rule": "arena_assert",
+    "expect_severity": "warn"
+  }
+]

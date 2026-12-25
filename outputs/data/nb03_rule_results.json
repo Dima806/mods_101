@@ -1,0 +1,22 @@
+{
+  "per_rule": {
+    "uv_not_pip": {
+      "severity": "block",
+      "planted": 4,
+      "caught": 4
+    },
+    "no_em_dash": {
+      "severity": "block",
+      "planted": 2,
+      "caught": 2
+    },
+    "arena_assert": {
+      "severity": "warn",
+      "planted": 2,
+      "caught": 2
+    }
+  },
+  "catch_rate": 1.0,
+  "false_block_rate": 0.0,
+  "total": 18
+}

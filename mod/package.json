@@ -1,0 +1,10 @@
+{
+  "name": "mods-101-guardrails",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A Claude mod that enforces the house workflow at the moment of action",
+  "scripts": {
+    "test": "node --test"
+  }
+}

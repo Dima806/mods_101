@@ -1,0 +1,17 @@
+{
+  "hook": [
+    "uv_not_pip (block)",
+    "no_em_dash (block)",
+    "arena_assert (warn)"
+  ],
+  "advisory": [
+    "arena: full judgement",
+    "architecture / naming",
+    "risky refactors"
+  ],
+  "ci": [
+    "dead code (vulture)",
+    "full test suite",
+    "conventions over the tree"
+  ]
+}
